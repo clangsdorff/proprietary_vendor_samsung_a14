@@ -370,7 +370,6 @@ PRODUCT_PACKAGES += \
     libskeymint10device \
     libskeymint_cli \
     libvkmanager_vendor \
-    libwifi-hal \
     nfc_nci_sec \
     unihal_android \
     unihal_cutils \
