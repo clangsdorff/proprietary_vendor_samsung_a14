@@ -103,7 +103,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a14/proprietary/vendor/etc/init/vendor.samsung.hardware.security.fkeymaster-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.security.fkeymaster-service.rc \
     vendor/samsung/a14/proprietary/vendor/etc/init/vendor.samsung.hardware.security.widevine.keyprov-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.security.widevine.keyprov-service.rc \
     vendor/samsung/a14/proprietary/vendor/etc/init/vendor.samsung.rild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.rild.rc \
-    vendor/samsung/a14/proprietary/vendor/etc/init/vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0-service.rc \
     vendor/samsung/a14/proprietary/vendor/etc/init/wifi.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wifi.rc \
     vendor/samsung/a14/proprietary/vendor/etc/init/wifi_slsi_850.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wifi_slsi_850.rc \
     vendor/samsung/a14/proprietary/vendor/etc/libnfc-sec-vendor.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-sec-vendor.conf \
@@ -218,14 +217,9 @@ PRODUCT_PACKAGES += \
     libcodec2_soft_eac3dec \
     libdeccfg \
     samsung.software.media.c2@1.0-service \
-    android.hardware.graphics.extension.composer3-V2-ndk \
-    arm.graphics-V1-ndk \
     libGLES_mali \
-    android.hardware.graphics.allocator@4.0-impl_stock \
-    android.hardware.graphics.mapper@4.0-impl_stock \
     audio.primary.default \
     camera.s5e3830 \
-    hwcomposer.s5e3830 \
     vulkan.mali \
     libBeauty_v4.camera.samsung \
     libDualCamBokehCapture.camera.samsung \
@@ -241,7 +235,6 @@ PRODUCT_PACKAGES += \
     libExynosC2Mpeg4Enc \
     libExynosC2Vp8Dec \
     libExynosC2Vp8Enc \
-    libExynosHWCService \
     libFace_Landmark_API.camera.samsung \
     libHprFace_GAE_api.camera.samsung \
     libHpr_RecGAE_cvFeature_v1.0.camera.samsung \
@@ -250,36 +243,28 @@ PRODUCT_PACKAGES += \
     libOpenCL_stock \
     libOpenCv.camera.samsung \
     libSEF.quram \
-    libacryl \
     libalsautils_sec \
     libbeautyshot.arcsoft \
     libbt-vendor_stock \
     libc2filterplugin \
-    libcsc \
+    libcsc_sec \
     libdisplayaiqe \
-    libdisplaycolor_default \
-    libdisplaycolorwrapper \
-    libdrmresource \
     libegis_fp_normal_sensor_test \
     libexifa.camera.samsung \
     libexynoscamera3 \
     libexynoscamera_plugin \
     libexynoscamera_plugin_utils \
     libexynoscamera_tdnr_plugin \
-    libexynosdisplay \
-    libexynosgraphicbuffer \
-    libexynosscaler \
-    libexynosutils \
-    libexynosv4l2 \
+    libexynosscaler_sec \
+    libexynosutils_sec \
+    libexynosv4l2_sec \
     libface_landmark_lite.arcsoft \
     libfloatingfeature \
     libgf_in_system_lib \
     libgpudataproducer \
-    libhdrwrapper \
     libheifcapture \
-    libhwjpeg \
+    libhwjpeg_sec \
     libimagecodec_native.quram \
-    libion_exynos \
     liblivefocus_preview_engine \
     liblivefocus_preview_interface \
     libmfb \
@@ -390,7 +375,6 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.radio.sim-V1-ndk \
     vendor.samsung.hardware.security.fkeymaster-V1-ndk \
     vendor.samsung.hardware.security.widevine.keyprov-V1-ndk \
-    vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0 \
     com.google.android.widevine.nonupdatable \
     com.samsung.android.camera.unihal.signed \
     secaudiohalaidl_manifest.xml \
@@ -407,7 +391,6 @@ PRODUCT_PACKAGES += \
     secaudiohalaidl \
     vendor.samsung.hardware.camera.provider-service_64 \
     vendor.samsung.hardware.security.widevine.keyprov-service \
-    vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0-service \
     tzdaemon \
     tzts_daemon \
     vendor.samsung.hardware.security.fkeymaster-service \
