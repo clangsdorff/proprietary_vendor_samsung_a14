@@ -6,81 +6,9 @@ soong_namespace {
     imports: [
         "device/samsung/s5e3830-common",
         "hardware/samsung",
+        "hardware/samsung_slsi-linaro/exynos",
+        "hardware/samsung_slsi-linaro/graphics",
     ],
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.extension.composer3-V2-ndk",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/android.hardware.graphics.extension.composer3-V2-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/android.hardware.graphics.extension.composer3-V2-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "arm.graphics-V1-ndk",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/arm.graphics-V1-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/arm.graphics-V1-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
 }
 
 cc_prebuilt_library_shared {
@@ -144,136 +72,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.allocator@4.0-impl_stock",
-    stem: "android.hardware.graphics.allocator@4.0-impl",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/hw/android.hardware.graphics.allocator@4.0-impl.so",
-            ],
-            shared_libs: [
-                "libdrm",
-                "libhardware",
-                "liblog",
-                "libcutils",
-                "libion_exynos",
-                "libsync",
-                "libutils",
-                "libnativewindow",
-                "libhidlbase",
-                "libgralloctypes",
-                "libbase",
-                "android.hardware.graphics.allocator@4.0",
-                "android.hardware.graphics.mapper@4.0",
-                "android.hardware.graphics.common@1.2",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/android.hardware.graphics.allocator@4.0-impl.so",
-            ],
-            shared_libs: [
-                "libdrm",
-                "libhardware",
-                "liblog",
-                "libcutils",
-                "libion_exynos",
-                "libsync",
-                "libutils",
-                "libnativewindow",
-                "libhidlbase",
-                "libgralloctypes",
-                "libbase",
-                "android.hardware.graphics.allocator@4.0",
-                "android.hardware.graphics.mapper@4.0",
-                "android.hardware.graphics.common@1.2",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.mapper@4.0-impl_stock",
-    stem: "android.hardware.graphics.mapper@4.0-impl",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/hw/android.hardware.graphics.mapper@4.0-impl.so",
-            ],
-            shared_libs: [
-                "libdrm",
-                "libhardware",
-                "liblog",
-                "libcutils",
-                "libion_exynos",
-                "libsync",
-                "libutils",
-                "libnativewindow",
-                "libhidlbase",
-                "libgralloctypes",
-                "libbase",
-                "arm.graphics-V1-ndk",
-                "android.hardware.graphics.mapper@4.0",
-                "android.hardware.graphics.common@1.2",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/android.hardware.graphics.mapper@4.0-impl.so",
-            ],
-            shared_libs: [
-                "libdrm",
-                "libhardware",
-                "liblog",
-                "libcutils",
-                "libion_exynos",
-                "libsync",
-                "libutils",
-                "libnativewindow",
-                "libhidlbase",
-                "libgralloctypes",
-                "libbase",
-                "arm.graphics-V1-ndk",
-                "android.hardware.graphics.mapper@4.0",
-                "android.hardware.graphics.common@1.2",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "audio.primary.default",
     owner: "samsung",
     strip: {
@@ -327,7 +125,7 @@ cc_prebuilt_library_shared {
                 "libhardware",
                 "libutils",
                 "libion_exynos",
-                "libhwjpeg",
+                "libhwjpeg_sec",
                 "libnativewindow",
                 "libion",
                 "libexynoscamera3",
@@ -341,62 +139,6 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "hwcomposer.s5e3830",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/hw/hwcomposer.s5e3830.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libutils",
-                "libexynosdisplay",
-                "libacryl",
-                "libui",
-                "libion",
-                "android.hardware.graphics.composer3-V3-ndk",
-                "android.hardware.graphics.extension.composer3-V2-ndk",
-                "libExynosHWCService",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/hwcomposer.s5e3830.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libutils",
-                "libexynosdisplay",
-                "libacryl",
-                "libui",
-                "libion",
-                "android.hardware.graphics.composer3-V3-ndk",
-                "android.hardware.graphics.extension.composer3-V2-ndk",
-                "libExynosHWCService",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
     relative_install_path: "hw",
     prefer: true,
     soc_specific: true,
@@ -654,7 +396,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -682,7 +424,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -723,7 +465,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -751,7 +493,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -792,7 +534,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -820,7 +562,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -861,7 +603,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -889,7 +631,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -930,7 +672,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -958,7 +700,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -999,7 +741,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -1027,7 +769,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -1068,7 +810,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -1096,7 +838,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -1137,7 +879,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -1165,7 +907,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -1206,7 +948,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -1234,7 +976,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -1275,7 +1017,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -1303,76 +1045,13 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2",
+                "libexynosv4l2_sec",
                 "libacryl",
                 "libion_exynos",
                 "libui",
                 "libexynosgraphicbuffer",
                 "libc++",
                 "libclang_rt.ubsan_standalone",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libExynosHWCService",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libExynosHWCService.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libutils",
-                "libbinder",
-                "libexynosdisplay",
-                "libacryl",
-                "libui",
-                "libion",
-                "android.hardware.graphics.composer3-V3-ndk",
-                "libhdrwrapper",
-                "libdisplaycolor_default",
-                "libdisplayaiqe",
-                "libdisplaycolorwrapper",
-                "android.hardware.graphics.extension.composer3-V2-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libExynosHWCService.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libutils",
-                "libbinder",
-                "libexynosdisplay",
-                "libacryl",
-                "libui",
-                "libion",
-                "android.hardware.graphics.composer3-V3-ndk",
-                "libhdrwrapper",
-                "libdisplaycolor_default",
-                "libdisplayaiqe",
-                "libdisplaycolorwrapper",
-                "android.hardware.graphics.extension.composer3-V2-ndk",
-                "libc++",
                 "libc",
                 "libm",
                 "libdl",
@@ -1679,49 +1358,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libacryl",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libacryl.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libion_exynos",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libacryl.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libion_exynos",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libalsautils_sec",
     owner: "samsung",
     strip: {
@@ -1913,7 +1549,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcsc",
+    name: "libcsc_sec",
     owner: "samsung",
     strip: {
         none: true,
@@ -1921,11 +1557,11 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libcsc.so",
+                "proprietary/vendor/lib64/libcsc_sec.so",
             ],
             shared_libs: [
                 "liblog",
-                "libexynosscaler",
+                "libexynosscaler_sec",
                 "libc++",
                 "libc",
                 "libm",
@@ -1969,137 +1605,6 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "libcutils",
                 "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libdisplaycolor_default",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libdisplaycolor_default.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libxml2",
-                "libcutils",
-                "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libdisplaycolor_default.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libxml2",
-                "libcutils",
-                "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libdisplaycolorwrapper",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libdisplaycolorwrapper.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libion_exynos",
-                "libion",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libdisplaycolorwrapper.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libion_exynos",
-                "libion",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libdrmresource",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libdrmresource.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libdrm",
-                "liblog",
-                "libutils",
-                "libhardware",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libdrmresource.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libdrm",
-                "liblog",
-                "libutils",
-                "libhardware",
                 "libc++",
                 "libc",
                 "libm",
@@ -2191,12 +1696,12 @@ cc_prebuilt_library_shared {
                 "libcamera_metadata",
                 "libutilscallstack",
                 "libion",
-                "libexynosutils",
-                "libhwjpeg",
-                "libexynosv4l2",
+                "libexynosutils_sec",
+                "libhwjpeg_sec",
+                "libexynosv4l2_sec",
                 "libion_exynos",
                 "libsync",
-                "libcsc",
+                "libcsc_sec",
                 "libexynosgraphicbuffer",
                 "libsecnativefeature",
                 "libuniplugin",
@@ -2304,7 +1809,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "liblog",
                 "libexynoscamera_plugin",
-                "libexynosutils",
+                "libexynosutils_sec",
                 "libmfb",
                 "libc++",
                 "libc",
@@ -2319,155 +1824,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libexynosdisplay",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libexynosdisplay.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libhardware",
-                "libhardware_legacy",
-                "libutils",
-                "libsync",
-                "libacryl",
-                "libui",
-                "libion_exynos",
-                "libion",
-                "libexynosgraphicbuffer",
-                "libdrmresource",
-                "libdrm",
-                "libdisplaycolor_default",
-                "libdisplayaiqe",
-                "libdisplaycolorwrapper",
-                "android.hardware.graphics.composer3-V3-ndk",
-                "android.hardware.common-V2-ndk",
-                "libbinder_ndk",
-                "libjsoncpp",
-                "libbase",
-                "libhdrwrapper",
-                "libutilscallstack",
-                "android.hardware.graphics.extension.composer3-V2-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libexynosdisplay.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libhardware",
-                "libhardware_legacy",
-                "libutils",
-                "libsync",
-                "libacryl",
-                "libui",
-                "libion_exynos",
-                "libion",
-                "libexynosgraphicbuffer",
-                "libdrmresource",
-                "libdrm",
-                "libdisplaycolor_default",
-                "libdisplayaiqe",
-                "libdisplaycolorwrapper",
-                "android.hardware.graphics.composer3-V3-ndk",
-                "android.hardware.common-V2-ndk",
-                "libbinder_ndk",
-                "libjsoncpp",
-                "libbase",
-                "libhdrwrapper",
-                "libutilscallstack",
-                "android.hardware.graphics.extension.composer3-V2-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libexynosgraphicbuffer",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libexynosgraphicbuffer.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libhardware",
-                "libgralloctypes",
-                "libhidlbase",
-                "libui",
-                "android.hardware.graphics.allocator@2.0",
-                "android.hardware.graphics.allocator@3.0",
-                "android.hardware.graphics.allocator@4.0",
-                "android.hardware.graphics.common@1.2",
-                "android.hardware.graphics.mapper@2.0",
-                "android.hardware.graphics.mapper@2.1",
-                "android.hardware.graphics.mapper@3.0",
-                "android.hardware.graphics.mapper@4.0",
-                "libion_exynos",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libexynosgraphicbuffer.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libhardware",
-                "libgralloctypes",
-                "libhidlbase",
-                "libui",
-                "android.hardware.graphics.allocator@2.0",
-                "android.hardware.graphics.allocator@3.0",
-                "android.hardware.graphics.allocator@4.0",
-                "android.hardware.graphics.common@1.2",
-                "android.hardware.graphics.mapper@2.0",
-                "android.hardware.graphics.mapper@2.1",
-                "android.hardware.graphics.mapper@3.0",
-                "android.hardware.graphics.mapper@4.0",
-                "libion_exynos",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libexynosscaler",
+    name: "libexynosscaler_sec",
     owner: "samsung",
     strip: {
         none: true,
@@ -2475,7 +1832,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libexynosscaler.so",
+                "proprietary/vendor/lib64/libexynosscaler_sec.so",
             ],
             shared_libs: [
                 "liblog",
@@ -2495,7 +1852,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libexynosutils",
+    name: "libexynosutils_sec",
     owner: "samsung",
     strip: {
         none: true,
@@ -2503,7 +1860,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libexynosutils.so",
+                "proprietary/vendor/lib/libexynosutils_sec.so",
             ],
             shared_libs: [
                 "liblog",
@@ -2518,7 +1875,7 @@ cc_prebuilt_library_shared {
         },
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libexynosutils.so",
+                "proprietary/vendor/lib64/libexynosutils_sec.so",
             ],
             shared_libs: [
                 "liblog",
@@ -2538,7 +1895,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libexynosv4l2",
+    name: "libexynosv4l2_sec",
     owner: "samsung",
     strip: {
         none: true,
@@ -2546,12 +1903,12 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libexynosv4l2.so",
+                "proprietary/vendor/lib/libexynosv4l2_sec.so",
             ],
             shared_libs: [
                 "liblog",
                 "libutils",
-                "libexynosutils",
+                "libexynosutils_sec",
                 "libc++",
                 "libc",
                 "libm",
@@ -2560,12 +1917,12 @@ cc_prebuilt_library_shared {
         },
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libexynosv4l2.so",
+                "proprietary/vendor/lib64/libexynosv4l2_sec.so",
             ],
             shared_libs: [
                 "liblog",
                 "libutils",
-                "libexynosutils",
+                "libexynosutils_sec",
                 "libc++",
                 "libc",
                 "libm",
@@ -2705,49 +2062,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libhdrwrapper",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libhdrwrapper.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libion_exynos",
-                "libion",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libhdrwrapper.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libion_exynos",
-                "libion",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libheifcapture",
     owner: "samsung",
     strip: {
@@ -2799,7 +2113,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libhwjpeg",
+    name: "libhwjpeg_sec",
     owner: "samsung",
     strip: {
         none: true,
@@ -2807,7 +2121,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libhwjpeg.so",
+                "proprietary/vendor/lib64/libhwjpeg_sec.so",
             ],
             shared_libs: [
                 "liblog",
@@ -2855,45 +2169,6 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libz",
                 "libc",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libion_exynos",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libion_exynos.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libion",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libion_exynos.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libion",
-                "libc++",
-                "libc",
-                "libm",
                 "libdl",
             ],
         },
@@ -5553,7 +4828,7 @@ cc_prebuilt_library_shared {
                 "unihal_android",
                 "liblog",
                 "libcutils",
-                "libcsc",
+                "libcsc_sec",
                 "libui",
                 "libc++",
                 "libc",
@@ -6356,34 +5631,6 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
-cc_prebuilt_library_shared {
-    name: "vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
 prebuilt_apex {
     name: "com.google.android.widevine.nonupdatable",
     owner: "samsung",
@@ -6684,45 +5931,6 @@ cc_prebuilt_binary {
                 "libbinder_ndk",
                 "libbinder",
                 "vendor.samsung.hardware.security.widevine.keyprov-V1-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0-service",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0-service",
-            ],
-            shared_libs: [
-                "libutils",
-                "libcutils",
-                "libhidlbase",
-                "libhidltransport",
-                "liblog",
-                "libbinder",
-                "libsync",
-                "libhardware",
-                "android.hardware.graphics.composer@2.1",
-                "android.hardware.graphics.allocator@2.0",
-                "vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0",
-                "libExynosHWCService",
-                "libion",
-                "libdrm",
                 "libc++",
                 "libc",
                 "libm",
