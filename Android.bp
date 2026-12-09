@@ -397,7 +397,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -426,7 +426,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -468,7 +468,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -497,7 +497,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -539,7 +539,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -568,7 +568,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -610,7 +610,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -639,7 +639,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -681,7 +681,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -710,7 +710,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -752,7 +752,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -781,7 +781,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -823,7 +823,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -852,7 +852,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -894,7 +894,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -923,7 +923,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -965,7 +965,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -994,7 +994,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -1036,7 +1036,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -1065,7 +1065,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libExynosC2ComponentRM",
                 "libExynosC2ComponentStore",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libacryl",
                 "libion_exynos",
                 "libui",
@@ -1378,49 +1378,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libalsautils_sec",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libalsautils_sec.so",
-            ],
-            shared_libs: [
-                "libaudioutils",
-                "libcutils",
-                "liblog",
-                "libtinyalsa_sec",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libalsautils_sec.so",
-            ],
-            shared_libs: [
-                "libaudioutils",
-                "libcutils",
-                "liblog",
-                "libtinyalsa_sec",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libbeautyshot.arcsoft",
     owner: "samsung",
     strip: {
@@ -1716,9 +1673,9 @@ cc_prebuilt_library_shared {
                 "libcamera_metadata",
                 "libutilscallstack",
                 "libion",
-                "libexynosutils_sec",
+                "libexynosutils",
                 "libhwjpeg_sec",
-                "libexynosv4l2_sec",
+                "libexynosv4l2",
                 "libion_exynos",
                 "libsync",
                 "libcsc_sec",
@@ -1829,7 +1786,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "liblog",
                 "libexynoscamera_plugin",
-                "libexynosutils_sec",
+                "libexynosutils",
                 "libmfb",
                 "libc++",
                 "libc",
@@ -1867,90 +1824,6 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libexynosutils_sec",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libexynosutils_sec.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libhardware",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libexynosutils_sec.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libhardware",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libexynosv4l2_sec",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libexynosv4l2_sec.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libexynosutils_sec",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libexynosv4l2_sec.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libexynosutils_sec",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -2044,32 +1917,6 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libc++",
                 "liblog",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libgpudataproducer",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libgpudataproducer.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libbase",
-                "libc++",
                 "libc",
                 "libm",
                 "libdl",
@@ -3108,30 +2955,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libuuid_vendor",
-    stem: "libuuid",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libuuid.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libc",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libvideobeauty.arcsoft",
     owner: "samsung",
     strip: {
@@ -3234,41 +3057,6 @@ cc_prebuilt_library_shared {
                 "libhardware",
                 "android.hardware.sensors@2.0",
                 "android.hardware.sensors@2.0-ScopedWakelock",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "sensors.inputvirtual",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/sensors.inputvirtual.so",
-            ],
-            shared_libs: [
-                "android.hardware.sensors@1.0",
-                "android.hardware.sensors@2.0",
-                "android.hardware.sensors@2.0-ScopedWakelock",
-                "android.hardware.sensors@2.1",
-                "libcutils",
-                "liblog",
-                "libhidlbase",
-                "libhidltransport",
-                "libutils",
-                "libhardware",
-                "libhardware_legacy",
                 "libc++",
                 "libc",
                 "libm",
@@ -3799,35 +3587,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.soundtrigger@2.0-impl",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/hw/android.hardware.soundtrigger@2.0-impl.so",
-            ],
-            shared_libs: [
-                "libhardware",
-                "libutils",
-                "android.hardware.soundtrigger@2.0",
-                "android.hardware.soundtrigger@2.0-core",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "audio.primary.s5e3830",
     owner: "samsung",
     strip: {
@@ -4077,7 +3836,6 @@ cc_prebuilt_library_shared {
                 "libtinycompress",
                 "libaudioutils",
                 "libaudioroute_sec",
-                "libalsautils_sec",
                 "libexpat",
                 "libSamsungPostProcessConvertor",
                 "libaudioparamupdate",
@@ -5977,7 +5735,7 @@ cc_prebuilt_binary {
             ],
             shared_libs: [
                 "libteecl",
-                "libuuid_vendor",
+                "libext2_uuid",
                 "liblog",
                 "libc",
                 "libdl",
@@ -6002,7 +5760,7 @@ cc_prebuilt_binary {
             ],
             shared_libs: [
                 "libteecl",
-                "libuuid_vendor",
+                "libext2_uuid",
                 "liblog",
                 "libc",
                 "libdl",
