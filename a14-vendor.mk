@@ -223,18 +223,6 @@ PRODUCT_PACKAGES += \
     vulkan.mali \
     libBeauty_v4.camera.samsung \
     libDualCamBokehCapture.camera.samsung \
-    libExynosC2ComponentRM \
-    libExynosC2ComponentStore \
-    libExynosC2H263Dec \
-    libExynosC2H263Enc \
-    libExynosC2H264Dec \
-    libExynosC2H264Enc \
-    libExynosC2HevcDec \
-    libExynosC2HevcEnc \
-    libExynosC2Mpeg4Dec \
-    libExynosC2Mpeg4Enc \
-    libExynosC2Vp8Dec \
-    libExynosC2Vp8Enc \
     libFace_Landmark_API.camera.samsung \
     libHprFace_GAE_api.camera.samsung \
     libHpr_RecGAE_cvFeature_v1.0.camera.samsung \
@@ -245,7 +233,6 @@ PRODUCT_PACKAGES += \
     libSEF.quram \
     libbeautyshot.arcsoft \
     libbt-vendor_stock \
-    libc2filterplugin \
     libcsc_sec \
     libdisplayaiqe \
     libegis_fp_normal_sensor_test \
