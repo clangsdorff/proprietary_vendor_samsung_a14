@@ -6,14 +6,10 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/samsung/a14
 
 PRODUCT_COPY_FILES += \
-    vendor/samsung/a14/proprietary/vendor/etc/init/samsung.software.media.c2@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/samsung.software.media.c2@1.0-service.rc \
-    vendor/samsung/a14/proprietary/vendor/etc/media_codecs_dolby_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_dolby_audio.xml \
-    vendor/samsung/a14/proprietary/vendor/etc/seccomp_policy/samsung.software.media.c2-base-policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/samsung.software.media.c2-base-policy \
-    vendor/samsung/a14/proprietary/vendor/etc/seccomp_policy/samsung.software.media.c2-ext-policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/samsung.software.media.c2-ext-policy \
+    vendor/samsung/a14/proprietary/vendor/etc/SoundBoosterParam.txt:$(TARGET_COPY_OUT_VENDOR)/etc/SoundBoosterParam.txt \
     vendor/samsung/a14/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_configurations.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_configurations.json \
     vendor/samsung/a14/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_scenarios.json \
     vendor/samsung/a14/proprietary/vendor/etc/audio_board_info.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_board_info.xml \
-    vendor/samsung/a14/proprietary/vendor/etc/SoundBoosterParam.txt:$(TARGET_COPY_OUT_VENDOR)/etc/SoundBoosterParam.txt \
     vendor/samsung/a14/proprietary/vendor/etc/audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration.xml \
     vendor/samsung/a14/proprietary/vendor/etc/audio_policy_volumes.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_volumes.xml \
     vendor/samsung/a14/proprietary/vendor/etc/beauty/settings.dat:$(TARGET_COPY_OUT_VENDOR)/etc/beauty/settings.dat \
@@ -35,6 +31,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a14/proprietary/vendor/etc/init/init.sensorhub.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.sensorhub.rc \
     vendor/samsung/a14/proprietary/vendor/etc/init/init.vendor.onebinary.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.onebinary.rc \
     vendor/samsung/a14/proprietary/vendor/etc/init/init.vendor.sysfw.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.sysfw.rc \
+    vendor/samsung/a14/proprietary/vendor/etc/init/samsung.software.media.c2@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/samsung.software.media.c2@1.0-service.rc \
     vendor/samsung/a14/proprietary/vendor/etc/init/secaudiohalaidl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/secaudiohalaidl.rc \
     vendor/samsung/a14/proprietary/vendor/etc/init/teegris.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/teegris.rc \
     vendor/samsung/a14/proprietary/vendor/etc/init/vendor.samsung.hardware.camera.provider-service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.camera.provider-service_64.rc \
@@ -48,6 +45,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a14/proprietary/vendor/etc/locale/plmn_delta_zh-rCN.bin:$(TARGET_COPY_OUT_VENDOR)/etc/locale/plmn_delta_zh-rCN.bin \
     vendor/samsung/a14/proprietary/vendor/etc/locale/plmn_delta_zh-rHK.bin:$(TARGET_COPY_OUT_VENDOR)/etc/locale/plmn_delta_zh-rHK.bin \
     vendor/samsung/a14/proprietary/vendor/etc/locale/plmn_delta_zh-rTW.bin:$(TARGET_COPY_OUT_VENDOR)/etc/locale/plmn_delta_zh-rTW.bin \
+    vendor/samsung/a14/proprietary/vendor/etc/media_codecs_dolby_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_dolby_audio.xml \
     vendor/samsung/a14/proprietary/vendor/etc/mixer_gains.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_gains.xml \
     vendor/samsung/a14/proprietary/vendor/etc/mixer_paths.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_paths.xml \
     vendor/samsung/a14/proprietary/vendor/etc/mtu-conf.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mtu-conf.xml \
@@ -63,6 +61,8 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a14/proprietary/vendor/etc/plmn_delta_ltn.bin:$(TARGET_COPY_OUT_VENDOR)/etc/plmn_delta_ltn.bin \
     vendor/samsung/a14/proprietary/vendor/etc/plmn_delta_usagsm.bin:$(TARGET_COPY_OUT_VENDOR)/etc/plmn_delta_usagsm.bin \
     vendor/samsung/a14/proprietary/vendor/etc/plmn_se13_prebuilt.bin:$(TARGET_COPY_OUT_VENDOR)/etc/plmn_se13_prebuilt.bin \
+    vendor/samsung/a14/proprietary/vendor/etc/seccomp_policy/samsung.software.media.c2-base-policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/samsung.software.media.c2-base-policy \
+    vendor/samsung/a14/proprietary/vendor/etc/seccomp_policy/samsung.software.media.c2-ext-policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/samsung.software.media.c2-ext-policy \
     vendor/samsung/a14/proprietary/vendor/etc/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf \
     vendor/samsung/a14/proprietary/vendor/etc/str/str_preference_data.dat:$(TARGET_COPY_OUT_VENDOR)/etc/str/str_preference_data.dat \
     vendor/samsung/a14/proprietary/vendor/etc/sysconfig/vendor-apex-allowlist.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sysconfig/vendor-apex-allowlist.xml \
@@ -149,15 +149,8 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a14/proprietary/vendor/tee/driver/00000000-0000-0000-0000-564c544b4456:$(TARGET_COPY_OUT_VENDOR)/tee/driver/00000000-0000-0000-0000-564c544b4456
 
 PRODUCT_PACKAGES += \
-    libSecC2ComponentStore \
-    libcodec2_soft_ac4dec \
-    libcodec2_soft_common_sec \
-    libcodec2_soft_eac3dec \
-    libdeccfg \
-    samsung.software.media.c2@1.0-service \
     libGLES_mali \
     audio.primary.default \
-    camera.s5e3830 \
     vulkan.mali \
     libBeauty_v4.camera.samsung \
     libDualCamBokehCapture.camera.samsung \
@@ -168,86 +161,73 @@ PRODUCT_PACKAGES += \
     libLocalTM_wrapper.camera.samsung \
     libOpenCL_stock \
     libOpenCv.camera.samsung \
-    libSEF.quram \
-    libbeautyshot.arcsoft \
-    libbt-vendor_stock \
-    libcsc_sec \
-    libdisplayaiqe \
-    libegis_fp_normal_sensor_test \
-    libexifa.camera.samsung \
-    libexynoscamera3 \
-    libexynoscamera_plugin \
-    libexynoscamera_plugin_utils \
-    libexynoscamera_tdnr_plugin \
-    libexynosscaler_sec \
-    libface_landmark_lite.arcsoft \
-    libfloatingfeature \
-    libgf_in_system_lib \
-    libheifcapture \
-    libhwjpeg_sec \
-    libimagecodec_native.quram \
-    liblivefocus_preview_engine \
-    liblivefocus_preview_interface \
-    libmfb \
-    libmpbase \
-    libpadm \
-    libphotohdr \
-    libqfp_sensortest \
-    libremosaic_wrapper \
-    libsavscmn \
-    libsavsvc \
-    libsecaudioinfo \
-    libsecnativefeature \
-    libsecril-client \
-    libsehbluetooth_audio_session_aidl \
-    libsemnativecarrierfeature \
-    libsensorlistener \
-    libsensorndkbridge_sec \
-    libsfp_sensor \
-    libsfp_teegw \
-    libsimba.media.samsung \
-    libskhynix_q2b_5022Q_shared \
-    libstagefright_foundation_vendor \
-    libsynaFpSensorTestNwd \
-    libteecl \
-    libtinyalsa_sec \
-    libuniapi \
-    libuniplugin \
-    libvideobeauty.arcsoft \
-    libvideobeauty_interface \
-    libwrappergps \
-    sensors.grip \
-    sensors.sensorhub \
-    libaudioeffectoffload \
-    libaudiosaplus_sec \
-    libprofileparamstorage \
-    libsecaudiocoreutils \
-    libspatializerparamstorage \
-    libswdap \
     lib_SoundAlive_AlbumArt_ver105 \
     lib_SoundAlive_play_plus_ver400 \
     lib_SoundBooster_ver1100 \
-    vendor.samsung.hardware.biometrics.fingerprint-V1-ndk \
-    vendor.samsung.hardware.bluetooth.audio-V2-ndk \
-    vendor.samsung.hardware.bluetooth.audio-impl \
-    vendor.samsung.hardware.thermal@1.0 \
+    libbeautyshot.arcsoft \
+    libbt-vendor_stock \
+    libdisplayaiqe \
+    libexifa.camera.samsung \
+    libexynoscamera_plugin_utils \
+    libface_landmark_lite.arcsoft \
+    libfloatingfeature \
+    libheifcapture \
+    libimagecodec_native.quram \
+    libmpbase \
+    libpadm \
+    libphotohdr \
+    libprofileparamstorage \
+    libsavscmn \
+    libsavsvc \
+    libsecaudiocoreutils \
+    libsecaudioinfo \
+    libsecnativefeature \
+    libsecril-client \
+    libsensorndkbridge_sec \
+    libsimba.media.samsung \
+    libspatializerparamstorage \
+    libstagefright_foundation_vendor \
+    libtinyalsa_sec \
+    libaudioeffectoffload \
+    libaudiosaplus_sec \
+    libswdap \
     android.hardware.gnss@2.1-impl_stock \
+    camera.s5e3830 \
     camera.unihal.default \
     libsecaudiohal_aidl \
+    libSEF.quram \
+    libSecC2ComponentStore \
     libVendorSemDataProps \
     libVendorSemTelephonyProps \
     lib_samsung_profiler \
+    libcodec2_soft_ac4dec \
+    libcodec2_soft_common_sec \
+    libcodec2_soft_eac3dec \
+    libcsc_sec \
+    libdeccfg \
     libdlrmsc \
     libdualcam_refocus_image \
     libdualcam_refocus_video \
+    libegis_fp_normal_sensor_test \
     libengmode_client \
+    libexynoscamera3 \
+    libexynoscamera_plugin \
+    libexynoscamera_tdnr_plugin \
+    libexynosscaler_sec \
     libfocuspeaking \
     libfocuspeaking.uniplugin@1.0 \
     libformatConverter.unifunc \
+    libgf_in_system_lib \
     libhigh_dynamic_range_bokeh \
+    libhwjpeg_sec \
     libimgproc_sw.unifunc@common \
+    liblivefocus_preview_engine \
+    liblivefocus_preview_interface \
+    libmfb \
     liboemcrypto \
     libomp_vendor \
+    libqfp_sensortest \
+    libremosaic_wrapper \
     libremosaiclib \
     libril_sem \
     libsamsungcamerahal \
@@ -257,10 +237,25 @@ PRODUCT_PACKAGES += \
     libscaler_sw.unifunc \
     libsec-ril \
     libsec2lsi_conversion \
+    libsehbluetooth_audio_session_aidl \
+    libsemnativecarrierfeature \
+    libsensorlistener \
+    libsfp_sensor \
+    libsfp_teegw \
     libskeymint10device \
     libskeymint_cli \
+    libskhynix_q2b_5022Q_shared \
+    libsynaFpSensorTestNwd \
+    libteecl \
+    libuniapi \
+    libuniplugin \
+    libvideobeauty.arcsoft \
+    libvideobeauty_interface \
     libvkmanager_vendor \
+    libwrappergps \
     nfc_nci_sec \
+    sensors.grip \
+    sensors.sensorhub \
     unihal_android \
     unihal_cutils \
     unihal_entry \
@@ -269,6 +264,9 @@ PRODUCT_PACKAGES += \
     unihal_scenario \
     unihal_uniplugin@1.0 \
     vendor.samsung.hardware.audio-V1-ndk \
+    vendor.samsung.hardware.biometrics.fingerprint-V1-ndk \
+    vendor.samsung.hardware.bluetooth.audio-V2-ndk \
+    vendor.samsung.hardware.bluetooth.audio-impl \
     vendor.samsung.hardware.camera.device-V1-ndk \
     vendor.samsung.hardware.camera.provider-V1-ndk \
     vendor.samsung.hardware.keymint-V2-ndk \
@@ -281,6 +279,7 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.radio.sim-V1-ndk \
     vendor.samsung.hardware.security.fkeymaster-V1-ndk \
     vendor.samsung.hardware.security.widevine.keyprov-V1-ndk \
+    vendor.samsung.hardware.thermal@1.0 \
     com.google.android.widevine.nonupdatable \
     com.samsung.android.camera.unihal.signed \
     secaudiohalaidl_manifest.xml \
@@ -288,12 +287,12 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.radio_manifest_2_202404.xml \
     vendor.samsung.hardware.security.fkeymaster-service.xml \
     vendor.samsung.hardware.security.widevine.keyprov-service.xml \
-    vendor.samsung.hardware.sehradio_manifest_2_202404.xml \
     android.hardware.security.keymint-service.samsung \
     gps \
     gpsd \
     macloader \
     rild \
+    samsung.software.media.c2@1.0-service \
     secaudiohalaidl \
     vendor.samsung.hardware.camera.provider-service_64 \
     vendor.samsung.hardware.security.widevine.keyprov-service \
