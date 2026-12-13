@@ -287,6 +287,7 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.radio_manifest_2_202404.xml \
     vendor.samsung.hardware.security.fkeymaster-service.xml \
     vendor.samsung.hardware.security.widevine.keyprov-service.xml \
+    vendor.samsung.hardware.sehradio_manifest_2_202404.xml \
     android.hardware.security.keymint-service.samsung \
     gps \
     gpsd \
