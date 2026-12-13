@@ -231,18 +231,6 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.bluetooth.audio-V2-ndk \
     vendor.samsung.hardware.bluetooth.audio-impl \
     vendor.samsung.hardware.thermal@1.0 \
-    audio.primary.s5e3830 \
-    libSamsungPostProcessConvertor \
-    lib_SamsungRec_07010 \
-    lib_SoundAlive_SRC384_ver320 \
-    lib_soundaliveresampler \
-    libaboxdump \
-    libaudio-ril \
-    libaudioparamupdate \
-    libaudioproxy \
-    libaudioroute_sec \
-    liblastaboxmsg \
-    librecordalive \
     android.hardware.gnss@2.1-impl_stock \
     camera.unihal.default \
     libsecaudiohal_aidl \
