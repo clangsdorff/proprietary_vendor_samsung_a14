@@ -4654,6 +4654,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64",
             ],
             shared_libs: [
+                "libcamera_provider_shim",
                 "android.hardware.camera.device-V3-ndk",
                 "android.hardware.camera.common-V1-ndk",
                 "android.hardware.camera.provider-V3-ndk",
