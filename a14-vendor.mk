@@ -51,7 +51,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a14/proprietary/vendor/tee/00000000-0000-0000-0000-4b45594d5354:$(TARGET_COPY_OUT_VENDOR)/tee/00000000-0000-0000-0000-4b45594d5354
 
 PRODUCT_PACKAGES += \
-    lib_SoundAlive_play_plus_ver400 \
     libexynoscamera_plugin_utils \
     libsecril-client \
     camera.s5e3830 \
