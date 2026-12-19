@@ -62,7 +62,7 @@ PRODUCT_PACKAGES += \
     libmfb \
     libremosaic_wrapper \
     libril_sem \
-    libsec-ril \
+    libsec-ril-impl \
     libsec2lsi_conversion \
     libsemnativecarrierfeature \
     libsfp_sensor \
